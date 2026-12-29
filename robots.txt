@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://unfreezedesk.github.io/sitemap.xml
